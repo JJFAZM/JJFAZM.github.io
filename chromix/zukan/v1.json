@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 202611280456,
+ "revision": 202612010916,
  "themes": [
   {
    "id": "enogu",
@@ -5115,6 +5115,133 @@
        "hex": "#1A2B5E",
        "name": "日本海ネイビー",
        "nameEn": "Sea of Japan Navy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wagashi",
+   "name": "和菓子の色",
+   "nameEn": "Wagashi Sweets",
+   "icon": "🍡",
+   "addedAt": "2026-12-01",
+   "chunks": [
+    {
+     "no": 1,
+     "name": "春の和菓子",
+     "nameEn": "Spring Sweets",
+     "free": true,
+     "colors": [
+      {
+       "hex": "#F4C7CF",
+       "name": "桜餅",
+       "nameEn": "Sakura Mochi"
+      },
+      {
+       "hex": "#6E8A45",
+       "name": "草餅",
+       "nameEn": "Kusa Mochi"
+      },
+      {
+       "hex": "#A8B060",
+       "name": "うぐいす餅",
+       "nameEn": "Uguisu Mochi"
+      },
+      {
+       "hex": "#B83A4B",
+       "name": "椿餅",
+       "nameEn": "Tsubaki Mochi"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "餡と焼き菓子",
+     "nameEn": "Bean Paste & Baked",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#4A2C2A",
+       "name": "こしあん",
+       "nameEn": "Koshian Bean Paste"
+      },
+      {
+       "hex": "#8B5A3C",
+       "name": "きんつば",
+       "nameEn": "Kintsuba"
+      },
+      {
+       "hex": "#E8B649",
+       "name": "栗きんとん",
+       "nameEn": "Kuri Kinton"
+      },
+      {
+       "hex": "#D9B77E",
+       "name": "きな粉餅",
+       "nameEn": "Kinako Mochi"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "茶席の和菓子",
+     "nameEn": "Tea Ceremony Sweets",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#3E4A26",
+       "name": "抹茶羊羹",
+       "nameEn": "Matcha Yokan"
+      },
+      {
+       "hex": "#E9A0B0",
+       "name": "練り切り(桃)",
+       "nameEn": "Peach Nerikiri"
+      },
+      {
+       "hex": "#F2D27A",
+       "name": "黄身しぐれ",
+       "nameEn": "Kimi Shigure"
+      },
+      {
+       "hex": "#F3EEE3",
+       "name": "落雁",
+       "nameEn": "Rakugan"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "涼と彩り",
+     "nameEn": "Cool & Colorful",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#A8D8E0",
+       "name": "錦玉羹",
+       "nameEn": "Kingyokukan",
+       "i18n": {
+        "es": "Azul aire",
+        "ko": "공기 블루",
+        "pt": "Azul Ar",
+        "zh": "空氣藍"
+       }
+      },
+      {
+       "hex": "#6FA8C8",
+       "name": "琥珀糖(青)",
+       "nameEn": "Blue Kohakuto"
+      },
+      {
+       "hex": "#F0D543",
+       "name": "柚子餅",
+       "nameEn": "Yuzu Mochi"
+      },
+      {
+       "hex": "#7B4B7F",
+       "name": "紫芋きんとん",
+       "nameEn": "Purple Yam Kinton"
       }
      ]
     }
