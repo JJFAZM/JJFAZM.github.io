@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 202612041236,
+ "revision": 202612041237,
  "themes": [
   {
    "id": "enogu",
@@ -4749,6 +4749,307 @@
       "pt": "Névoa Noturna",
       "zh": "深夜與霧"
      }
+    }
+   ]
+  },
+  {
+   "id": "kokki2",
+   "name": "世界の国旗色（新版）",
+   "nameEn": "World Flag Colors",
+   "icon": "🌍",
+   "addedAt": "2026-12-04",
+   "chunks": [
+    {
+     "no": 1,
+     "name": "東アジアの象徴",
+     "nameEn": "East Asian Icons",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#C80030",
+       "name": "日本レッド",
+       "nameEn": "Hinomaru Red"
+      },
+      {
+       "hex": "#E83010",
+       "name": "チャイナレッド",
+       "nameEn": "China Red"
+      },
+      {
+       "hex": "#003D8C",
+       "name": "コリアブルー",
+       "nameEn": "Korea Blue"
+      },
+      {
+       "hex": "#0070C5",
+       "name": "モンゴルブルー",
+       "nameEn": "Mongolia Blue"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "東南アジアの活気",
+     "nameEn": "Southeast Asian Vibrancy",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#B51D36",
+       "name": "タイレッド",
+       "nameEn": "Thailand Red"
+      },
+      {
+       "hex": "#FFE519",
+       "name": "ベトナムイエロー",
+       "nameEn": "Vietnam Yellow"
+      },
+      {
+       "hex": "#F50000",
+       "name": "インドネシアレッド",
+       "nameEn": "Indonesia Red"
+      },
+      {
+       "hex": "#0040BF",
+       "name": "フィリピンブルー",
+       "nameEn": "Philippines Blue"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "南アジアの伝統",
+     "nameEn": "South Asian Tradition",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#FFA040",
+       "name": "インドサフラン",
+       "nameEn": "India Saffron"
+      },
+      {
+       "hex": "#014D22",
+       "name": "パキスタングリーン",
+       "nameEn": "Pakistan Green"
+      },
+      {
+       "hex": "#007558",
+       "name": "バングラデシュグリーン",
+       "nameEn": "Bangladesh Green"
+      },
+      {
+       "hex": "#9E1840",
+       "name": "スリランカマルーン",
+       "nameEn": "Sri Lanka Maroon"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "中東の力強さ",
+     "nameEn": "Middle Eastern Strength",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#BF0F24",
+       "name": "パンアラブレッド",
+       "nameEn": "Pan Arab Red"
+      },
+      {
+       "hex": "#008544",
+       "name": "パンアラブグリーン",
+       "nameEn": "Pan Arab Green"
+      },
+      {
+       "hex": "#0A0A0A",
+       "name": "ブラックスタンダード",
+       "nameEn": "Arab Black",
+       "i18n": {
+        "es": "Negro árabe",
+        "ko": "아랍 블랙",
+        "pt": "Preto Árabe",
+        "zh": "阿拉伯黑"
+       }
+      },
+      {
+       "hex": "#F8F8F8",
+       "name": "ホワイトスタンダード",
+       "nameEn": "Arab White",
+       "i18n": {
+        "es": "Blanco árabe",
+        "ko": "아랍 화이트",
+        "pt": "Branco Árabe",
+        "zh": "阿拉伯白"
+       }
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "name": "アフリカの大地",
+     "nameEn": "African Landscapes",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#FCDD09",
+       "name": "エチオピアイエロー",
+       "nameEn": "Ethiopia Yellow"
+      },
+      {
+       "hex": "#006600",
+       "name": "ケニアグリーン",
+       "nameEn": "Kenya Green"
+      },
+      {
+       "hex": "#D9132A",
+       "name": "ガーナレッド",
+       "nameEn": "Ghana Red"
+      },
+      {
+       "hex": "#C2B280",
+       "name": "サハラサンド",
+       "nameEn": "Sahara Sand"
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "name": "ヨーロッパの伝統",
+     "nameEn": "European Tradition",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#0055A4",
+       "name": "フランスブルー",
+       "nameEn": "France Blue"
+      },
+      {
+       "hex": "#009246",
+       "name": "イタリアグリーン",
+       "nameEn": "Italy Green"
+      },
+      {
+       "hex": "#FFCE00",
+       "name": "ドイツゴールド",
+       "nameEn": "Germany Gold"
+      },
+      {
+       "hex": "#AA151B",
+       "name": "スペインレッド",
+       "nameEn": "Spain Red"
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "name": "北欧の自然",
+     "nameEn": "Nordic Nature",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#006AA7",
+       "name": "スウェーデンブルー",
+       "nameEn": "Sweden Blue"
+      },
+      {
+       "hex": "#FECC00",
+       "name": "スウェーデンイエロー",
+       "nameEn": "Sweden Yellow"
+      },
+      {
+       "hex": "#003580",
+       "name": "フィンランドブルー",
+       "nameEn": "Finland Blue"
+      },
+      {
+       "hex": "#BA0C2F",
+       "name": "ノルウェーレッド",
+       "nameEn": "Norway Red"
+      }
+     ]
+    },
+    {
+     "no": 8,
+     "name": "北米の象徴",
+     "nameEn": "North American Icons",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#B22234",
+       "name": "アメリカレッド",
+       "nameEn": "USA Red"
+      },
+      {
+       "hex": "#3C3B6E",
+       "name": "アメリカブルー",
+       "nameEn": "USA Blue"
+      },
+      {
+       "hex": "#FF1A1A",
+       "name": "カナダレッド",
+       "nameEn": "Canada Red"
+      },
+      {
+       "hex": "#006847",
+       "name": "メキシコグリーン",
+       "nameEn": "Mexico Green"
+      }
+     ]
+    },
+    {
+     "no": 9,
+     "name": "中南米の情熱",
+     "nameEn": "Latin American Passion",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#009C3B",
+       "name": "ブラジルグリーン",
+       "nameEn": "Brazil Green"
+      },
+      {
+       "hex": "#74ACDF",
+       "name": "アルゼンチンブルー",
+       "nameEn": "Argentina Blue"
+      },
+      {
+       "hex": "#D52B1E",
+       "name": "チリレッド",
+       "nameEn": "Chile Red"
+      },
+      {
+       "hex": "#D91023",
+       "name": "ペルーレッド",
+       "nameEn": "Peru Red"
+      }
+     ]
+    },
+    {
+     "no": 10,
+     "name": "オセアニアの海",
+     "nameEn": "Oceanian Seas",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#012169",
+       "name": "オーストラリアブルー",
+       "nameEn": "Australia Blue"
+      },
+      {
+       "hex": "#00247D",
+       "name": "ニュージーランドブルー",
+       "nameEn": "NZ Blue"
+      },
+      {
+       "hex": "#5BC0EB",
+       "name": "フィジーブルー",
+       "nameEn": "Fiji Blue"
+      },
+      {
+       "hex": "#C40E22",
+       "name": "サモアレッド",
+       "nameEn": "Samoa Red"
+      }
+     ]
     }
    ]
   },
