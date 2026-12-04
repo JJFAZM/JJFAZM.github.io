@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 202612010916,
+ "revision": 202612041236,
  "themes": [
   {
    "id": "enogu",
@@ -5974,6 +5974,127 @@
        "hex": "#8E7F52",
        "name": "枯れ野",
        "nameEn": "Dry Field"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diner",
+   "name": "アメリカンダイナーの色",
+   "nameEn": "American Diner Colors",
+   "icon": "🍔",
+   "addedAt": "2026-12-04",
+   "chunks": [
+    {
+     "no": 1,
+     "name": "カウンター",
+     "nameEn": "Counter",
+     "free": true,
+     "colors": [
+      {
+       "hex": "#C8281E",
+       "name": "ケチャップ",
+       "nameEn": "Ketchup Red"
+      },
+      {
+       "hex": "#E3B01E",
+       "name": "マスタード",
+       "nameEn": "Mustard Yellow"
+      },
+      {
+       "hex": "#7A9A2C",
+       "name": "ピクルス",
+       "nameEn": "Pickle Green"
+      },
+      {
+       "hex": "#D9A55C",
+       "name": "ハンバーガーバンズ",
+       "nameEn": "Burger Bun"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "ソーダファウンテン",
+     "nameEn": "Soda Fountain",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#F7B6C8",
+       "name": "ミルクシェイクのピンク",
+       "nameEn": "Milkshake Pink"
+      },
+      {
+       "hex": "#9ED9C0",
+       "name": "ミントのブース",
+       "nameEn": "Mint Booth"
+      },
+      {
+       "hex": "#B0152F",
+       "name": "チェリー",
+       "nameEn": "Cherry"
+      },
+      {
+       "hex": "#F6E9C9",
+       "name": "バニラシェイク",
+       "nameEn": "Vanilla Shake"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "店内",
+     "nameEn": "Interior",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#C9CED3",
+       "name": "クロームの銀",
+       "nameEn": "Chrome Silver"
+      },
+      {
+       "hex": "#2C6FBB",
+       "name": "ジュークボックスの青",
+       "nameEn": "Jukebox Blue"
+      },
+      {
+       "hex": "#1E1E1E",
+       "name": "チェッカーの黒",
+       "nameEn": "Checker Black"
+      },
+      {
+       "hex": "#FF4FA3",
+       "name": "ネオンピンク",
+       "nameEn": "Neon Pink"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "ルート66",
+     "nameEn": "Route 66",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#F2C100",
+       "name": "黄色い中央線",
+       "nameEn": "Center Line Yellow"
+      },
+      {
+       "hex": "#3A3C40",
+       "name": "アスファルト",
+       "nameEn": "Asphalt"
+      },
+      {
+       "hex": "#7FB6E6",
+       "name": "ルート66の空",
+       "nameEn": "Open Road Sky"
+      },
+      {
+       "hex": "#B8613A",
+       "name": "赤土の路肩",
+       "nameEn": "Red Dirt Shoulder"
       }
      ]
     }
