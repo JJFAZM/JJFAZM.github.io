@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 202612041237,
+ "revision": 202612061721,
  "themes": [
   {
    "id": "enogu",
@@ -6396,6 +6396,127 @@
        "hex": "#B8613A",
        "name": "赤土の路肩",
        "nameEn": "Red Dirt Shoulder"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "southwest",
+   "name": "サウスウエストの色",
+   "nameEn": "Southwest Desert Colors",
+   "icon": "🌵",
+   "addedAt": "2026-12-07",
+   "chunks": [
+    {
+     "no": 1,
+     "name": "砂漠の岩",
+     "nameEn": "Desert Rock",
+     "free": true,
+     "colors": [
+      {
+       "hex": "#B7512F",
+       "name": "赤い砂岩",
+       "nameEn": "Red Sandstone"
+      },
+      {
+       "hex": "#C99A6B",
+       "name": "日干しレンガ",
+       "nameEn": "Adobe"
+      },
+      {
+       "hex": "#DE6F37",
+       "name": "メサの夕焼け",
+       "nameEn": "Mesa Sunset"
+      },
+      {
+       "hex": "#E6C79A",
+       "name": "砂丘",
+       "nameEn": "Sand Dune"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "サボテンと花",
+     "nameEn": "Cactus & Blooms",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#4E7D4A",
+       "name": "サボテンの緑",
+       "nameEn": "Saguaro Green"
+      },
+      {
+       "hex": "#E0457B",
+       "name": "サボテンの花",
+       "nameEn": "Prickly Pear Blossom"
+      },
+      {
+       "hex": "#9FAE8A",
+       "name": "セージブラッシュ",
+       "nameEn": "Sagebrush"
+      },
+      {
+       "hex": "#A8245E",
+       "name": "ウチワサボテンの実",
+       "nameEn": "Prickly Pear Fruit"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "サンタフェの暮らし",
+     "nameEn": "Santa Fe Living",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#2B7FB8",
+       "name": "サンタフェの青い扉",
+       "nameEn": "Santa Fe Blue Door"
+      },
+      {
+       "hex": "#BB2D24",
+       "name": "唐辛子のリース",
+       "nameEn": "Chile Ristra"
+      },
+      {
+       "hex": "#E7C26A",
+       "name": "とうもろこし粉",
+       "nameEn": "Cornmeal"
+      },
+      {
+       "hex": "#2FB6A8",
+       "name": "ターコイズジュエリー",
+       "nameEn": "Turquoise Jewelry"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "織物",
+     "nameEn": "Woven Blankets",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#A32A2A",
+       "name": "織物の赤",
+       "nameEn": "Weaving Red"
+      },
+      {
+       "hex": "#2A2623",
+       "name": "織物の黒",
+       "nameEn": "Weaving Black"
+      },
+      {
+       "hex": "#EDDFC1",
+       "name": "織物の生成り",
+       "nameEn": "Weaving Cream"
+      },
+      {
+       "hex": "#2A4A7A",
+       "name": "織物の藍",
+       "nameEn": "Weaving Indigo"
       }
      ]
     }
