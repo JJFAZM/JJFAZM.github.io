@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 202612061721,
+ "revision": 202612110510,
  "themes": [
   {
    "id": "enogu",
@@ -5549,6 +5549,127 @@
    ]
   },
   {
+   "id": "uchu",
+   "name": "宇宙・天体の色",
+   "nameEn": "Space & Stars",
+   "icon": "🪐",
+   "addedAt": "2026-12-11",
+   "chunks": [
+    {
+     "no": 1,
+     "name": "内側の惑星",
+     "nameEn": "Inner Planets",
+     "free": true,
+     "colors": [
+      {
+       "hex": "#FBB62D",
+       "name": "太陽",
+       "nameEn": "Sun"
+      },
+      {
+       "hex": "#9C948A",
+       "name": "水星",
+       "nameEn": "Mercury"
+      },
+      {
+       "hex": "#EADBB8",
+       "name": "金星",
+       "nameEn": "Venus"
+      },
+      {
+       "hex": "#2E6DB4",
+       "name": "地球の海",
+       "nameEn": "Earth's Ocean"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "赤い星と巨大惑星",
+     "nameEn": "Red Planet & Giants",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#CA4C1C",
+       "name": "火星",
+       "nameEn": "Mars"
+      },
+      {
+       "hex": "#C99E72",
+       "name": "木星の縞",
+       "nameEn": "Jupiter's Bands"
+      },
+      {
+       "hex": "#B5523B",
+       "name": "大赤斑",
+       "nameEn": "Great Red Spot"
+      },
+      {
+       "hex": "#CFAE6C",
+       "name": "土星の環",
+       "nameEn": "Saturn's Rings"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "遠い惑星と月",
+     "nameEn": "Outer Planets & Moon",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#9FD8DE",
+       "name": "天王星",
+       "nameEn": "Uranus"
+      },
+      {
+       "hex": "#3D4CA9",
+       "name": "海王星",
+       "nameEn": "Neptune"
+      },
+      {
+       "hex": "#BFBDB7",
+       "name": "月面",
+       "nameEn": "Lunar Surface"
+      },
+      {
+       "hex": "#1E2241",
+       "name": "真夜中の空",
+       "nameEn": "Midnight Sky"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "星と光の現象",
+     "nameEn": "Stars & Lights",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#5BD492",
+       "name": "オーロラ",
+       "nameEn": "Aurora"
+      },
+      {
+       "hex": "#D9568B",
+       "name": "オリオン大星雲",
+       "nameEn": "Orion Nebula"
+      },
+      {
+       "hex": "#F47336",
+       "name": "ベテルギウス",
+       "nameEn": "Betelgeuse"
+      },
+      {
+       "hex": "#CDDCF2",
+       "name": "シリウス",
+       "nameEn": "Sirius"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "meiga",
    "name": "名画の色",
    "nameEn": "Masterpiece Colors",
@@ -6275,6 +6396,127 @@
        "hex": "#8E7F52",
        "name": "枯れ野",
        "nameEn": "Dry Field"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nationalpark",
+   "name": "国立公園の色",
+   "nameEn": "National Park Colors",
+   "icon": "🏞️",
+   "addedAt": "2026-12-11",
+   "chunks": [
+    {
+     "no": 1,
+     "name": "峡谷と岩",
+     "nameEn": "Canyons & Rocks",
+     "free": true,
+     "colors": [
+      {
+       "hex": "#B0552F",
+       "name": "グランドキャニオンの地層",
+       "nameEn": "Grand Canyon Strata"
+      },
+      {
+       "hex": "#D96B3B",
+       "name": "ブライスキャニオンの朱",
+       "nameEn": "Bryce Hoodoo"
+      },
+      {
+       "hex": "#B7B1A6",
+       "name": "ヨセミテの花崗岩",
+       "nameEn": "Yosemite Granite"
+      },
+      {
+       "hex": "#CF8A55",
+       "name": "モニュメントバレーの砂",
+       "nameEn": "Monument Valley Sand"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "水と空",
+     "nameEn": "Water & Sky",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#5FC1C9",
+       "name": "氷河湖",
+       "nameEn": "Glacial Lake"
+      },
+      {
+       "hex": "#0F4C8A",
+       "name": "クレーターレイク",
+       "nameEn": "Crater Lake"
+      },
+      {
+       "hex": "#6FA8DC",
+       "name": "峡谷の空",
+       "nameEn": "Canyon Sky"
+      },
+      {
+       "hex": "#E0EAEB",
+       "name": "レーニア山の雪",
+       "nameEn": "Rainier Snow"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "温泉と砂漠",
+     "nameEn": "Geysers & Desert",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#E87A2A",
+       "name": "プリズマティックの橙",
+       "nameEn": "Prismatic Orange"
+      },
+      {
+       "hex": "#1FB5A8",
+       "name": "温泉のターコイズ",
+       "nameEn": "Hot Spring Turquoise"
+      },
+      {
+       "hex": "#E5E0CD",
+       "name": "デスバレーの塩原",
+       "nameEn": "Death Valley Salt"
+      },
+      {
+       "hex": "#A7A858",
+       "name": "ジョシュアツリー",
+       "nameEn": "Joshua Tree"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "森と湿地",
+     "nameEn": "Forest & Wetlands",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#7A3A26",
+       "name": "レッドウッドの樹皮",
+       "nameEn": "Redwood Bark"
+      },
+      {
+       "hex": "#2E5E3A",
+       "name": "セコイアの葉",
+       "nameEn": "Sequoia Foliage"
+      },
+      {
+       "hex": "#6E8B4E",
+       "name": "エバーグレーズ",
+       "nameEn": "Everglades"
+      },
+      {
+       "hex": "#8EA3B8",
+       "name": "スモーキー山脈の霞",
+       "nameEn": "Smoky Mountain Haze"
       }
      ]
     }
