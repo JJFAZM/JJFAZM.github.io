@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 202612110510,
+ "revision": 202612110745,
  "themes": [
   {
    "id": "enogu",
@@ -6759,6 +6759,248 @@
        "hex": "#2A4A7A",
        "name": "織物の藍",
        "nameEn": "Weaving Indigo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hansik",
+   "name": "韓国料理の色",
+   "nameEn": "Korean Food Colors",
+   "icon": "🍲",
+   "addedAt": "2026-12-11",
+   "chunks": [
+    {
+     "no": 1,
+     "name": "発酵の味",
+     "nameEn": "Fermented Flavors",
+     "free": true,
+     "colors": [
+      {
+       "hex": "#DC4A32",
+       "name": "キムチ",
+       "nameEn": "Kimchi"
+      },
+      {
+       "hex": "#972824",
+       "name": "コチュジャン",
+       "nameEn": "Gochujang"
+      },
+      {
+       "hex": "#8A5A2B",
+       "name": "テンジャン",
+       "nameEn": "Doenjang"
+      },
+      {
+       "hex": "#B07A24",
+       "name": "ごま油",
+       "nameEn": "Sesame Oil"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "ご飯とおかず",
+     "nameEn": "Rice & Sides",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#3E7A3A",
+       "name": "ほうれん草ナムル",
+       "nameEn": "Spinach Namul"
+      },
+      {
+       "hex": "#F08A24",
+       "name": "にんじんナムル",
+       "nameEn": "Carrot Namul"
+      },
+      {
+       "hex": "#EEE2A8",
+       "name": "豆もやし",
+       "nameEn": "Bean Sprouts"
+      },
+      {
+       "hex": "#F6C634",
+       "name": "卵黄",
+       "nameEn": "Egg Yolk"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "焼肉と鍋",
+     "nameEn": "BBQ & Stew",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#EBB5A0",
+       "name": "サムギョプサル",
+       "nameEn": "Samgyeopsal"
+      },
+      {
+       "hex": "#7DB84A",
+       "name": "サンチュ",
+       "nameEn": "Lettuce Wrap"
+      },
+      {
+       "hex": "#EEE5C8",
+       "name": "参鶏湯",
+       "nameEn": "Samgyetang"
+      },
+      {
+       "hex": "#CA3C20",
+       "name": "純豆腐チゲ",
+       "nameEn": "Sundubu Jjigae"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "屋台とお酒",
+     "nameEn": "Street Food & Drinks",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#F26A3A",
+       "name": "トッポッキ",
+       "nameEn": "Tteokbokki"
+      },
+      {
+       "hex": "#B8742E",
+       "name": "ホットク",
+       "nameEn": "Hotteok"
+      },
+      {
+       "hex": "#EEE8D8",
+       "name": "マッコリ",
+       "nameEn": "Makgeolli"
+      },
+      {
+       "hex": "#7FBF9A",
+       "name": "焼酎の瓶",
+       "nameEn": "Soju Bottle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hawaii",
+   "name": "ハワイの色",
+   "nameEn": "Hawaii Colors",
+   "icon": "🌋",
+   "addedAt": "2026-12-11",
+   "chunks": [
+    {
+     "no": 1,
+     "name": "火山と大地",
+     "nameEn": "Volcano & Land",
+     "free": true,
+     "colors": [
+      {
+       "hex": "#ED4E29",
+       "name": "キラウエアの溶岩",
+       "nameEn": "Kilauea Lava"
+      },
+      {
+       "hex": "#2B2B2E",
+       "name": "溶岩の黒",
+       "nameEn": "Lava Rock Black"
+      },
+      {
+       "hex": "#A8452A",
+       "name": "赤土",
+       "nameEn": "Red Soil"
+      },
+      {
+       "hex": "#7A7873",
+       "name": "火山灰",
+       "nameEn": "Volcanic Ash"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "海と空",
+     "nameEn": "Sea & Sky",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#3CC0C8",
+       "name": "ワイキキの海",
+       "nameEn": "Waikiki Sea"
+      },
+      {
+       "hex": "#0F4C8A",
+       "name": "太平洋の深み",
+       "nameEn": "Deep Pacific"
+      },
+      {
+       "hex": "#E6F2ED",
+       "name": "波しぶき",
+       "nameEn": "Sea Foam"
+      },
+      {
+       "hex": "#66B5E6",
+       "name": "ダイヤモンドヘッドの空",
+       "nameEn": "Diamond Head Sky"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "花",
+     "nameEn": "Flowers",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#E0245E",
+       "name": "ハイビスカス",
+       "nameEn": "Hibiscus"
+      },
+      {
+       "hex": "#FAE8A3",
+       "name": "プルメリア",
+       "nameEn": "Plumeria"
+      },
+      {
+       "hex": "#B8338A",
+       "name": "ブーゲンビリア",
+       "nameEn": "Bougainvillea"
+      },
+      {
+       "hex": "#F58A1F",
+       "name": "極楽鳥花",
+       "nameEn": "Bird of Paradise"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "島の恵み",
+     "nameEn": "Island Bounty",
+     "free": false,
+     "colors": [
+      {
+       "hex": "#2F7D4A",
+       "name": "熱帯雨林",
+       "nameEn": "Rainforest"
+      },
+      {
+       "hex": "#F2C230",
+       "name": "パイナップル",
+       "nameEn": "Pineapple"
+      },
+      {
+       "hex": "#EEE8D8",
+       "name": "ココナッツ",
+       "nameEn": "Coconut"
+      },
+      {
+       "hex": "#5A3A26",
+       "name": "コナコーヒー",
+       "nameEn": "Kona Coffee"
       }
      ]
     }
